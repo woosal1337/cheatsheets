@@ -8,7 +8,7 @@ Part of the cobanov.dev cheatsheet set. Companions: https://git.cobanov.dev/llms
 Mental model: sessions hold projects, windows group tasks, panes split focus.
 
 ## 01. Create, list, attach, and kill sessions
-The tmux backbone when you want work to survive terminal restarts.
+This is the tmux backbone when you want work to survive terminal restarts.
 ```
 tmux new -s work
 tmux ls
@@ -43,7 +43,7 @@ Ctrl-b x           # close current pane
 ```
 
 ## 05. Resize panes and zoom the one you care about
-Temporarily promote one pane without losing the grid.
+Good for temporarily promoting one pane without losing the grid.
 ```
 Ctrl-b Alt-Left
 Ctrl-b Alt-Right
@@ -63,7 +63,7 @@ Enter           # copy selection
 ```
 
 ## 07. Jump around windows and sessions visually
-Pickers for when several things are running at once.
+These pickers help when you have several things running at once.
 ```
 Ctrl-b w        # window picker
 Ctrl-b s        # session picker
@@ -71,7 +71,7 @@ Ctrl-b $        # rename session
 ```
 
 ## 08. Send the same command to every pane
-Handy when you intentionally need mirrored commands in multiple panes.
+Very handy when you intentionally need mirrored commands in multiple panes.
 ```
 Ctrl-b :setw synchronize-panes on
 # type once, every pane receives it
@@ -102,7 +102,7 @@ tmux source-file ~/.tmux.conf
 ```
 
 ## 12. Close the current pane, window, or whole session
-Pick the smallest thing to close so you do not accidentally kill unrelated work.
+Choose the smallest thing to close so you do not accidentally kill unrelated work.
 ```
 exit
 Ctrl-b &        # kill current window
@@ -111,4 +111,4 @@ tmux kill-session -t work
 
 ## Rules of thumb
 - prefix first, then the command
-- name sessions and windows so future-you can read the list
+- sessions hold projects · windows group tasks · panes split focus

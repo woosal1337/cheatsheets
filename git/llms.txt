@@ -68,11 +68,11 @@ Fix the marked sections, then stage and commit the resolved files.
 git status
 
 # edit files and remove conflict markers
-<<<<<<< HEAD
+&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD
 your change
 =======
 their change
->>>>>>> origin/main
+&gt;&gt;&gt;&gt;&gt;&gt;&gt; origin/main
 
 git add .
 git commit -m "resolve merge conflict"
